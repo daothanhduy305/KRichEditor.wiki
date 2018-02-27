@@ -1,6 +1,3 @@
-
-## Kotlin api: Customizations
-
 - To change activated/deactivated state colors:
 
         buttonActivatedColorId = R.color.customActivatedColor
