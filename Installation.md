@@ -1,5 +1,3 @@
-## Installation
-
 Add to root Gradle:
 
     allprojects {
