@@ -1,5 +1,3 @@
-## Kotlin api: Basic
-
 Simply initialize this from any Context:
 
     val editorFragment = kRichEditorFragment()
