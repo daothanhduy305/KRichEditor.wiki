@@ -1,13 +1,13 @@
-[Home](https://github.com/daothanhduy305/KRichEditor/wiki)
+[**Home**](https://github.com/daothanhduy305/KRichEditor/wiki)
 
-[Installation](https://github.com/daothanhduy305/KRichEditor/wiki/Installation)
+[**Installation**](https://github.com/daothanhduy305/KRichEditor/wiki/Installation)
 
-Java
-* [Basic](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Basic)
-* [Customizations](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Options-(Customizations))
-* [Advance](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Advance)
+**Java**
+* [_Basic_](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Basic)
+* [_Customizations_](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Options-(Customizations))
+* [_Advance_](https://github.com/daothanhduy305/KRichEditor/wiki/Java-api:-Advance)
 
-Kotlin
-* [Basic](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Basic)
-* [Customizations](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Customizations)
-* [Advance](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Advance)
+**Kotlin**
+* [_Basic_](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Basic)
+* [_Customizations_](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Customizations)
+* [_Advance_](https://github.com/daothanhduy305/KRichEditor/wiki/Kotlin-api:-Advance)
