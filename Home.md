@@ -1,22 +1,12 @@
 # Welcome to the KRichEditor wiki!
 
-## Install
+[![API](https://img.shields.io/badge/API-17%2B-brightgreen.svg?style=flat)](https://android-arsenal.com/api?level=17)
+[ ![Download](https://api.bintray.com/packages/ebolo/ebolo-oss/krichtexteditor/images/download.svg)](https://bintray.com/ebolo/ebolo-oss/krichtexteditor/_latestVersion)
+[![](https://jitpack.io/v/daothanhduy305/KRichEditor.svg)](https://jitpack.io/#daothanhduy305/KRichEditor)
+[![Build Status](https://travis-ci.org/daothanhduy305/KRichEditor.svg?branch=master)](https://travis-ci.org/daothanhduy305/KRichEditor)
+[![Android Arsenal](https://img.shields.io/badge/Android%20Arsenal-KRichEditor-orange.svg?style=flat)](https://android-arsenal.com/details/1/6611)
 
-Add to root Gradle:
-
-    allprojects {
-      repositories {
-          google()
-          jcenter()
-          ...
-          maven { url 'http://dl.bintray.com/ebolo/ebolo-oss' }
-          ...
-      }
-    }
-
-Gradle:
-
-    implementation 'com.ebolo:krichtexteditor:0.0.1'
+A rich text editor (based on [QuillJs](https://quilljs.com/) and [MRichTextEditor](https://github.com/Even201314/MRichEditor/)) ported to Kotlin
 
 ## Features
 
@@ -34,8 +24,6 @@ Gradle:
 - Quote
 - Ordered List
 - Unordered List
-- Code
-- Horizontal Rule
 - Link
 - Image
 - Justify Center
@@ -44,30 +32,18 @@ Gradle:
 - Justify Right
 - Subscript
 - Superscript
-- Font Name
 - Font Size
 - Indent
 - Outdent
 - Undo
 - Redo
 
-## Usage
+## Bugs/Not working/Not supporting
 
-Kotlin simple - simply initialize this from any Context:
+- RTL languages
 
-    val editorFragment = kRichEditorFragment()
+## Screenshot
 
-Kotlin advanced - you can customize it, too:
-
-    val editorFragment = kRichEditorFragment {
-        // Customization block
-    }
-        
-## Customizations
-
-- To change activated/deactivated state colors:
-
-        formatButtonActivatedColor = R.color.customActivatedColor
-        formatButtonDeactivatedColor = R.color.customDeactivatedColor
-        
-- ...more to come...
+<img src="https://github.com/daothanhduy305/KRichEditor/raw/master/ss/1.jpg" width="300"><img src="https://github.com/daothanhduy305/KRichEditor/raw/master/ss/2.jpg" width="300">
+<br/>
+<img src="https://github.com/daothanhduy305/KRichEditor/raw/master/ss/3.jpg" width="300"><img src="https://github.com/daothanhduy305/KRichEditor/raw/master/ss/4.jpg" width="300">
