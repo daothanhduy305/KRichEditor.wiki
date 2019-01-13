@@ -1,8 +1,12 @@
 - To retrieve HTML code:
 
-        editorFragment.editor.getHtml { html ->
+        editorFragment.editor.getHtmlContent { html ->
                 do_something_with(html)
         }
+
+- To set custom HTML content:
+
+        editorFragment.editor.setHtmlContent(htmlContent: String)
        
 - To retrieve text:
 
