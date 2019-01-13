@@ -1,12 +1,17 @@
 - To retrieve HTML code:
 
-        editorFragment.getEditor().getHtml( new OnHtmlReturned() {
+        editorFragment.getEditor().getHtmlContent( new OnHtmlReturned() {
             @Override
             public void process(@NotNull final String html) {
                 // Do something with html
             }
         } );
        
+- To set custom HTML content:
+
+        editorFragment.getEditor().setHtmlContent( String htmlContent );
+       
+
 - To retrieve text:
 
         editorFragment.getEditor().getText( new OnTextReturned() {
